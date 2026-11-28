@@ -1,0 +1,54 @@
+{
+  "random_state": 42,
+  "total_records": 1000,
+  "train_size": 800,
+  "val_size": 100,
+  "test_size": 100,
+  "feature_names_in": [
+    "Distance_km",
+    "Weather",
+    "Traffic_Level",
+    "Time_of_Day",
+    "Vehicle_Type",
+    "Preparation_Time_min",
+    "Courier_Experience_yrs"
+  ],
+  "feature_names_out": [
+    "Distance_km",
+    "Preparation_Time_min",
+    "Courier_Experience_yrs",
+    "Traffic_Level",
+    "Weather_Foggy",
+    "Weather_Rainy",
+    "Weather_Snowy",
+    "Weather_Windy",
+    "Time_of_Day_Evening",
+    "Time_of_Day_Morning",
+    "Time_of_Day_Night",
+    "Vehicle_Type_Car",
+    "Vehicle_Type_Scooter"
+  ],
+  "numeric_features": [
+    "Distance_km",
+    "Preparation_Time_min",
+    "Courier_Experience_yrs"
+  ],
+  "ordinal_features": [
+    "Traffic_Level"
+  ],
+  "nominal_features": [
+    "Weather",
+    "Time_of_Day",
+    "Vehicle_Type"
+  ],
+  "target_col": "Delivery_Time_min",
+  "preprocessor_path": "/Users/kishan/projects/FoodDeliveryPrediction/models/preprocessor.joblib",
+  "summary_statistics": {
+    "y_train_mean": 56.6325,
+    "y_train_std": 22.52207802909038,
+    "y_val_mean": 56.71,
+    "y_val_std": 18.343135120818527,
+    "y_test_mean": 57.55,
+    "y_test_std": 22.01118861493909
+  }
+}

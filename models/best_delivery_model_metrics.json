@@ -1,0 +1,63 @@
+{
+  "model_name": "Tuned Lasso",
+  "model_class": "Lasso",
+  "model_path": "/Users/kishan/projects/FoodDeliveryPrediction/models/best_delivery_model.joblib",
+  "optimal_hyperparameters": {
+    "alpha": 0.02
+  },
+  "train_metrics": {
+    "mae": 6.5467,
+    "rmse": 10.7944,
+    "r2": 0.77,
+    "mape": 10.98
+  },
+  "validation_metrics": {
+    "mae": 5.3608,
+    "rmse": 7.3581,
+    "r2": 0.8375,
+    "mape": 9.34
+  },
+  "test_metrics": {
+    "mae": 6.8234,
+    "rmse": 10.4986,
+    "r2": 0.7702,
+    "mape": 11.43
+  },
+  "target_variable": "Delivery_Time_min",
+  "input_features": {
+    "numeric_features": [
+      "Distance_km",
+      "Preparation_Time_min",
+      "Courier_Experience_yrs"
+    ],
+    "ordinal_features": [
+      "Traffic_Level"
+    ],
+    "nominal_features": [
+      "Weather",
+      "Time_of_Day",
+      "Vehicle_Type"
+    ]
+  },
+  "encoded_feature_names": [
+    "Distance_km",
+    "Preparation_Time_min",
+    "Courier_Experience_yrs",
+    "Traffic_Level",
+    "Weather_Foggy",
+    "Weather_Rainy",
+    "Weather_Snowy",
+    "Weather_Windy",
+    "Time_of_Day_Evening",
+    "Time_of_Day_Morning",
+    "Time_of_Day_Night",
+    "Vehicle_Type_Car",
+    "Vehicle_Type_Scooter"
+  ],
+  "visualizations": {
+    "model_comparison": "/Users/kishan/projects/FoodDeliveryPrediction/visualizations/evaluation/model_comparison.png",
+    "actual_vs_predicted": "/Users/kishan/projects/FoodDeliveryPrediction/visualizations/evaluation/actual_vs_predicted.png",
+    "residual_distribution": "/Users/kishan/projects/FoodDeliveryPrediction/visualizations/evaluation/residual_distribution.png",
+    "feature_importance": "/Users/kishan/projects/FoodDeliveryPrediction/visualizations/evaluation/feature_importance.png"
+  }
+}

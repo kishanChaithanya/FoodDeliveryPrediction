@@ -1,0 +1,148 @@
+{
+  "total_records": 1000,
+  "total_features": 9,
+  "numerical_features": [
+    "Distance_km",
+    "Preparation_Time_min",
+    "Courier_Experience_yrs",
+    "Delivery_Time_min"
+  ],
+  "categorical_features": [
+    "Weather",
+    "Traffic_Level",
+    "Time_of_Day",
+    "Vehicle_Type"
+  ],
+  "missing_summary": {
+    "Order_ID": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "Distance_km": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "Weather": {
+      "missing_count": 30,
+      "missing_pct": 3.0
+    },
+    "Traffic_Level": {
+      "missing_count": 30,
+      "missing_pct": 3.0
+    },
+    "Time_of_Day": {
+      "missing_count": 30,
+      "missing_pct": 3.0
+    },
+    "Vehicle_Type": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "Preparation_Time_min": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "Courier_Experience_yrs": {
+      "missing_count": 30,
+      "missing_pct": 3.0
+    },
+    "Delivery_Time_min": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    }
+  },
+  "categorical_distributions": {
+    "Weather": {
+      "Clear": 470,
+      "Rainy": 204,
+      "Foggy": 103,
+      "Snowy": 97,
+      "Windy": 96,
+      "nan": 30
+    },
+    "Traffic_Level": {
+      "Medium": 390,
+      "Low": 383,
+      "High": 197,
+      "nan": 30
+    },
+    "Time_of_Day": {
+      "Morning": 308,
+      "Evening": 293,
+      "Afternoon": 284,
+      "Night": 85,
+      "nan": 30
+    },
+    "Vehicle_Type": {
+      "Bike": 503,
+      "Scooter": 302,
+      "Car": 195
+    }
+  },
+  "descriptive_statistics": {
+    "Order_ID": {
+      "count": 1000.0,
+      "mean": 500.5,
+      "std": 288.8194360957494,
+      "min": 1.0,
+      "25%": 250.75,
+      "50%": 500.5,
+      "75%": 750.25,
+      "max": 1000.0
+    },
+    "Distance_km": {
+      "count": 1000.0,
+      "mean": 10.05997,
+      "std": 5.696655526120856,
+      "min": 0.59,
+      "25%": 5.105,
+      "50%": 10.19,
+      "75%": 15.0175,
+      "max": 19.99
+    },
+    "Preparation_Time_min": {
+      "count": 1000.0,
+      "mean": 16.982,
+      "std": 7.204552837031704,
+      "min": 5.0,
+      "25%": 11.0,
+      "50%": 17.0,
+      "75%": 23.0,
+      "max": 29.0
+    },
+    "Courier_Experience_yrs": {
+      "count": 970.0,
+      "mean": 4.579381443298969,
+      "std": 2.9143939478823078,
+      "min": 0.0,
+      "25%": 2.0,
+      "50%": 5.0,
+      "75%": 7.0,
+      "max": 9.0
+    },
+    "Delivery_Time_min": {
+      "count": 1000.0,
+      "mean": 56.732,
+      "std": 22.07091528009886,
+      "min": 8.0,
+      "25%": 41.0,
+      "50%": 55.5,
+      "75%": 71.0,
+      "max": 153.0
+    }
+  },
+  "iqr_outliers": {
+    "q1": 41.0,
+    "q3": 71.0,
+    "iqr": 30.0,
+    "lower_bound": -4.0,
+    "upper_bound": 116.0,
+    "outlier_count": 6
+  },
+  "correlations_with_target": {
+    "Distance_km": 0.7809983586157736,
+    "Preparation_Time_min": 0.3073499626156694,
+    "Courier_Experience_yrs": -0.09043292521201646,
+    "Delivery_Time_min": 1.0
+  }
+}

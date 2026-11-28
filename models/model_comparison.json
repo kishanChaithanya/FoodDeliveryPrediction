@@ -1,0 +1,156 @@
+{
+  "Baseline Linear Regression": {
+    "val_mae": 5.364,
+    "val_rmse": 7.3725,
+    "val_r2": 0.8368,
+    "val_mape": 9.33,
+    "test_mae": 6.7908,
+    "test_rmse": 10.4668,
+    "test_r2": 0.7716,
+    "test_mape": 11.33,
+    "best_params": "default"
+  },
+  "Baseline Ridge Regression": {
+    "val_mae": 5.363,
+    "val_rmse": 7.3712,
+    "val_r2": 0.8369,
+    "val_mape": 9.33,
+    "test_mae": 6.8073,
+    "test_rmse": 10.48,
+    "test_r2": 0.771,
+    "test_mape": 11.38,
+    "best_params": "default"
+  },
+  "Baseline Lasso Regression": {
+    "val_mae": 5.414,
+    "val_rmse": 7.3622,
+    "val_r2": 0.8373,
+    "val_mape": 9.5,
+    "test_mae": 6.9836,
+    "test_rmse": 10.6637,
+    "test_r2": 0.7629,
+    "test_mape": 11.91,
+    "best_params": "default"
+  },
+  "Baseline Random Forest": {
+    "val_mae": 6.4371,
+    "val_rmse": 8.744,
+    "val_r2": 0.7705,
+    "val_mape": 11.71,
+    "test_mae": 7.8722,
+    "test_rmse": 11.5408,
+    "test_r2": 0.7223,
+    "test_mape": 13.65,
+    "best_params": "default"
+  },
+  "Baseline Gradient Boosting": {
+    "val_mae": 6.478,
+    "val_rmse": 9.1688,
+    "val_r2": 0.7476,
+    "val_mape": 11.42,
+    "test_mae": 7.7975,
+    "test_rmse": 11.5664,
+    "test_r2": 0.7211,
+    "test_mape": 13.32,
+    "best_params": "default"
+  },
+  "Baseline Hist Gradient Boosting": {
+    "val_mae": 6.7454,
+    "val_rmse": 9.2757,
+    "val_r2": 0.7417,
+    "val_mape": 11.97,
+    "test_mae": 8.1821,
+    "test_rmse": 11.6602,
+    "test_r2": 0.7165,
+    "test_mape": 14.1,
+    "best_params": "default"
+  },
+  "Tuned Ridge": {
+    "val_mae": 5.3639,
+    "val_rmse": 7.3725,
+    "val_r2": 0.8368,
+    "val_mape": 9.33,
+    "test_mae": 6.7909,
+    "test_rmse": 10.4669,
+    "test_r2": 0.7716,
+    "test_mape": 11.33,
+    "best_params": {
+      "alpha": 0.01
+    }
+  },
+  "Tuned Lasso": {
+    "val_mae": 5.3608,
+    "val_rmse": 7.3581,
+    "val_r2": 0.8375,
+    "val_mape": 9.34,
+    "test_mae": 6.8234,
+    "test_rmse": 10.4986,
+    "test_r2": 0.7702,
+    "test_mape": 11.43,
+    "best_params": {
+      "alpha": 0.02
+    }
+  },
+  "Tuned ElasticNet": {
+    "val_mae": 5.3618,
+    "val_rmse": 7.3652,
+    "val_r2": 0.8372,
+    "val_mape": 9.34,
+    "test_mae": 6.8306,
+    "test_rmse": 10.5002,
+    "test_r2": 0.7701,
+    "test_mape": 11.45,
+    "best_params": {
+      "alpha": 0.01,
+      "l1_ratio": 0.8
+    }
+  },
+  "Tuned Random Forest": {
+    "val_mae": 6.2079,
+    "val_rmse": 8.2809,
+    "val_r2": 0.7941,
+    "val_mape": 11.28,
+    "test_mae": 7.7981,
+    "test_rmse": 11.4382,
+    "test_r2": 0.7272,
+    "test_mape": 13.57,
+    "best_params": {
+      "max_depth": 16,
+      "min_samples_leaf": 2,
+      "min_samples_split": 10,
+      "n_estimators": 100
+    }
+  },
+  "Tuned Gradient Boosting": {
+    "val_mae": 6.2029,
+    "val_rmse": 8.341,
+    "val_r2": 0.7911,
+    "val_mape": 11.2,
+    "test_mae": 7.5588,
+    "test_rmse": 11.3714,
+    "test_r2": 0.7304,
+    "test_mape": 13.12,
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "n_estimators": 160,
+      "subsample": 0.7
+    }
+  },
+  "Tuned Hist Gradient Boosting": {
+    "val_mae": 6.6111,
+    "val_rmse": 8.7879,
+    "val_r2": 0.7682,
+    "val_mape": 11.73,
+    "test_mae": 7.7174,
+    "test_rmse": 11.1673,
+    "test_r2": 0.74,
+    "test_mape": 13.3,
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_iter": 80,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 20
+    }
+  }
+}
